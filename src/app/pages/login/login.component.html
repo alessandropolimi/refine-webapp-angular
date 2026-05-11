@@ -1,0 +1,39 @@
+<div class="page">
+  <div class="card">
+    <h1 class="title">Log In</h1>
+    <div class="divider"></div>
+
+    <label class="label">Username:</label>
+    <input
+      class="input"
+      type="text"
+      [(ngModel)]="username"
+      placeholder=""
+      autocomplete="username"
+    />
+
+    <label class="label">Password:</label>
+    <div class="password-wrap">
+      <input
+        class="input password"
+        [type]="showPassword ? 'text' : 'password'"
+        [(ngModel)]="password"
+        placeholder=""
+        autocomplete="current-password"
+      />
+      <button class="show-btn" type="button" (click)="showPassword = !showPassword">
+        {{ showPassword ? 'Hide' : 'Show' }}
+      </button>
+    </div>
+
+   <div class="actions">
+  <button class="primary" type="button" (click)="login()">
+    Log In
+  </button>
+
+  <a class="link" (click)="  goSignup()" role="button">
+    Sign Up
+  </a>
+</div>
+
+</div>

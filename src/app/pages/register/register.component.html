@@ -1,0 +1,45 @@
+<div class="page">
+  <div class="card">
+    <h1 class="title">Sign Up</h1>
+    <div class="divider"></div>
+
+    <label class="label">Username:</label>
+    <input class="input" type="text" [(ngModel)]="username" autocomplete="username" />
+
+    <label class="label">Course:</label>
+    <input class="input" type="text" [(ngModel)]="course" />
+
+    <label class="label">Age:</label>
+    <input class="input" type="number" [(ngModel)]="age" min="0" />
+
+    <label class="label">Gender:</label>
+    <select class="input" [(ngModel)]="gender">
+      <option value="m">m</option>
+      <option value="f">f</option>
+      <option value="o">o</option>
+    </select>
+
+    <label class="label">Password:</label>
+    <div class="password-wrap">
+      <input
+        class="input password"
+        [type]="showPassword ? 'text' : 'password'"
+        [(ngModel)]="password"
+        autocomplete="new-password"
+      />
+      <button class="show-btn" type="button" (click)="showPassword = !showPassword">
+        {{ showPassword ? 'Hide' : 'Show' }}
+      </button>
+    </div>
+
+    <div class="actions">
+      <!-- ✅ AQUÍ VA register(), NO login() -->
+      <button class="primary" type="button" (click)="register()">
+        Sign Up
+      </button>
+
+      <!-- ✅ link de vuelta a login SIN TS -->
+      <a class="link" routerLink="/login">Log In</a>
+    </div>
+  </div>
+</div>

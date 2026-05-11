@@ -1,0 +1,179 @@
+/* =======================
+   ESTRUCTURA PRINCIPAL
+   ======================= */
+.wrap {
+  min-height: 100vh;
+  width: 100%;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.center {
+  text-align: center;
+}
+
+/* =======================
+   LOGO Y SUBTÍTULO
+   ======================= */
+.logoRow {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.logoRow img {
+  width: 70px;
+  height: 28px;
+}
+
+.subtitle {
+  color: #555;
+  font-size: 15px;
+  margin-bottom: 25px;
+}
+
+/* =======================
+   BLOQUE DE CONFIANZA
+   ======================= */
+.trustBox {
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.05);
+  padding: 20px 25px;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.trustQ {
+  font-weight: 600;
+  font-size: 16px;
+  color: #333;
+  margin: 0;
+}
+
+/* =======================
+   ICONOS DE VALORACIÓN
+   ======================= */
+.icons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.iconBtn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+  padding: 0;
+}
+
+.iconBtn:hover {
+  transform: scale(1.1);
+}
+
+.iconBtn img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  transition: all 0.2s ease-in-out;
+}
+
+.iconBtn img.selected {
+  border-color: #06b6d4;
+  box-shadow: 0 0 10px rgba(6, 182, 212, 0.5);
+}
+
+/* =======================
+   BARRA INFERIOR
+   ======================= */
+.bottomBar {
+  position: absolute;
+  bottom: 30px;
+  width: 80%;
+  max-width: 600px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 15px;
+}
+
+/* =======================
+   BOTONES
+   ======================= */
+.btnOutline {
+  background: transparent;
+  border: 1px solid #06b6d4;
+  color: #06b6d4;
+  padding: 8px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.btnOutline:hover {
+  background-color: #06b6d4;
+  color: white;
+}
+
+.btnGradient {
+  background: linear-gradient(90deg, #4b4bff, #ff3ac0);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: opacity 0.2s ease;
+}
+
+.btnGradient:hover {
+  opacity: 0.85;
+}
+
+.btnGradient:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* =======================
+   TEXTO DE PROGRESO
+   ======================= */
+.progress {
+  color: #666;
+  font-size: 14px;
+}
+
+/* =======================
+   RESPONSIVE
+   ======================= */
+@media (max-width: 600px) {
+  .trustBox {
+    padding: 16px;
+  }
+
+  .bottomBar {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .btnOutline,
+  .btnGradient {
+    width: 100%;
+    text-align: center;
+  }
+}

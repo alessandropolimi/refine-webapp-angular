@@ -1,0 +1,249 @@
+/* ============================
+   DASHBOARD (capturas 2 y 3)
+============================ */
+
+.dashboard-container{
+  min-height: 100vh;
+  background: #ffffff;
+  padding: 28px 22px;
+  box-sizing: border-box;
+}
+
+.dashboard-card{
+  max-width: 980px;
+  margin: 0 auto;
+  background: transparent; /* en la captura no hay caja grande alrededor */
+  padding: 0;
+}
+
+/* Header: username izquierda, logout arriba derecha */
+.header{
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.header-left h2{
+  margin: 0;
+  font-size: 34px;
+  font-weight: 800;
+  color: rgba(0,0,0,0.70);
+}
+
+/* Log out rojo arriba derecha */
+.btn-logout{
+  border: none;
+  background: #ff2d2d;
+  color: #fff;
+  font-weight: 800;
+  border-radius: 14px;
+  padding: 10px 16px;
+  cursor: pointer;
+  box-shadow: 0 10px 18px rgba(255,45,45,0.22);
+}
+
+.btn-logout:hover{ filter: brightness(0.98); }
+.btn-logout:active{ transform: translateY(1px); }
+
+.dashboard-card > h3{
+  margin: 8px 0 18px 0;
+  font-size: 18px;
+  font-weight: 800;
+  color: rgba(0,0,0,0.65);
+}
+
+/* Survey card como en captura: centrada, sombra, bordes redondeados */
+.survey-card{
+  width: 280px;
+  background: #fff;
+  border-radius: 18px;
+  padding: 22px;
+  box-sizing: border-box;
+  border: 1px solid rgba(0,0,0,0.04);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.10);
+  margin: 0 auto 18px auto; /* centrada */
+  position: relative;
+}
+
+/* cuando no hay surveys */
+.survey-card.empty{
+  width: 420px;
+  text-align: center;
+  color: rgba(0,0,0,0.60);
+}
+
+/* Título de la card */
+.survey-card h3{
+  margin: 0 0 12px 0;
+  font-size: 20px;
+  font-weight: 900;
+  color: rgba(0,0,0,0.72);
+  display: flex;
+  align-items: center;
+  justify-content: center; /* en captura está centrado */
+  gap: 10px;
+}
+
+.favicon{
+  width: 22px;
+  height: 22px;
+}
+
+/* textos centrados */
+.survey-card p{
+  margin: 8px 0;
+  text-align: center;
+  color: rgba(0,0,0,0.55);
+  font-size: 14px;
+}
+
+/* botón Continue rosa centrado, ancho completo */
+.survey-actions{
+  margin-top: 18px;
+  display: flex;
+  justify-content: center;
+}
+
+.btn-view{
+  width: 100%;
+  height: 44px;
+  border: none;
+  cursor: pointer;
+  border-radius: 12px;
+  background: #ff2d5f;
+  color: #fff;
+  font-weight: 900;
+  box-shadow: 0 10px 18px rgba(255,45,95,0.22);
+}
+
+.btn-view:hover{ filter: brightness(0.98); }
+.btn-view:active{ transform: translateY(1px); }
+
+/* Botón New Survey abajo a la izquierda (como captura) */
+.btn-new{
+  margin-top: 18px;
+  border: none;
+  cursor: pointer;
+  background: #ff2d5f;
+  color: #fff;
+  font-weight: 900;
+  border-radius: 12px;
+  padding: 12px 18px;
+  box-shadow: 0 10px 18px rgba(255,45,95,0.22);
+}
+
+/* ============================
+   INTRO (lo tuyo, estilo compatible)
+   (si ya lo tienes bonito, puedes ignorar esta parte)
+============================ */
+
+/* ============================
+   INTRO (pantalla inicial)
+============================ */
+
+.intro-container{
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  padding: 28px 18px;
+  box-sizing: border-box;
+}
+
+.intro-card{
+  width: 980px;
+  max-width: 92vw;
+  background: #fff;
+  border-radius: 20px;
+  padding: 28px 34px;
+  box-sizing: border-box;
+  border: 1px solid rgba(0,0,0,0.04);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.10);
+}
+
+.logo{
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+/* limita el logo enorme */
+.ai-logo{
+  width: 120px;
+  height: auto;
+  display: block;
+}
+
+.app-title{
+  margin: 0;
+  font-size: 52px;
+  font-weight: 900;
+  color: rgba(0,0,0,0.75);
+}
+
+/* texto */
+.intro-text{
+  margin: 0 0 20px 0;
+  line-height: 1.55;
+  color: rgba(0,0,0,0.70);
+  font-size: 16px;
+}
+
+/* caja de pregunta */
+.question-box{
+  margin-top: 18px;
+  padding: 18px;
+  border-radius: 16px;
+  background: rgba(0,0,0,0.03);
+  border: 1px solid rgba(0,0,0,0.06);
+}
+
+.question{
+  margin: 0 0 14px 0;
+  font-weight: 800;
+  color: rgba(0,0,0,0.75);
+}
+
+/* iconos */
+.icons{
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.icon-button{
+  border: none;
+  background: transparent;
+  padding: 6px;
+  cursor: pointer;
+  border-radius: 10px;
+}
+
+.icon-button img{
+  width: 46px;
+  height: 46px;
+  display: block;
+  opacity: 0.75;
+}
+
+.icon-button img.selected{
+  opacity: 1;
+  transform: translateY(-1px);
+}
+
+/* botón start */
+.btn-start{
+  margin-top: 18px;
+  border: none;
+  cursor: pointer;
+  background: #ff2d5f;
+  color: #fff;
+  font-weight: 900;
+  border-radius: 12px;
+  padding: 12px 18px;
+  box-shadow: 0 10px 18px rgba(255,45,95,0.22);
+}
+

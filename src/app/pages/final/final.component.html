@@ -1,0 +1,44 @@
+<div class="wrap">
+  <div class="center">
+    <!-- LOGO SUPERIOR -->
+    <div class="logoRow">
+      <img src="assets/ai.png" alt="AI Logo" />
+    </div>
+
+    <!-- SUBTÍTULO -->
+    <p class="subtitle">Just one more step before concluding the survey!</p>
+
+    <!-- BLOQUE PRINCIPAL DE CONFIANZA -->
+    <div class="trustBox">
+      <p class="trustQ">After this survey, how much do you trust AI models?</p>
+
+      <!-- ICONOS DE VALORACIÓN -->
+      <div class="icons">
+        <button
+          *ngFor="let icon of icons; let i = index"
+          class="iconBtn"
+          (click)="selectIcon(i)"
+        >
+          <img
+            [src]="icon.src"
+            [alt]="icon.label"
+            [class.selected]="selectedIcon === i"
+          />
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- BARRA INFERIOR DE NAVEGACIÓN -->
+  <div class="bottomBar">
+    <button class="btnOutline" (click)="back()">← Back</button>
+    <p class="progress">Step 6 of 6</p>
+    <button
+      class="btnGradient"
+      [disabled]="selectedIcon === null"
+      (click)="finish()"
+    >
+      Finish →
+    </button>
+  </div>
+</div>

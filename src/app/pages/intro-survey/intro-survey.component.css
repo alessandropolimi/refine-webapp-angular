@@ -1,0 +1,97 @@
+.intro-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ececff, #ffffff);
+  padding: 20px;
+}
+
+.intro-card {
+  width: 700px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  padding: 45px 50px;
+  text-align: center;
+  animation: fadeIn 0.5s ease;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.ai-logo {
+  width: 60px;
+  height: auto;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+.question-box {
+  margin-top: 30px;
+  background: #fafaff;
+  border: 1px solid #e1e1ff;
+  border-radius: 14px;
+  padding: 20px 18px;
+  box-shadow: inset 0 0 12px rgba(75, 75, 255, 0.05);
+}
+
+.icons {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.icon-button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.icon-button:hover {
+  transform: scale(1.08);
+}
+
+.icon-button img {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 3px solid transparent;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+  transition: all 0.25s ease;
+}
+
+.icon-button img.selected {
+  border: 3px solid #5a5aff;
+  box-shadow: 0 0 10px rgba(90, 90, 255, 0.3);
+}
+
+.btn-start {
+  margin-top: 30px;
+  background: linear-gradient(90deg, #4b4bff, #ff3ac0);
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.btn-start:hover {
+  opacity: 0.92;
+  transform: translateY(-2px);
+}
+
+/* Animación suave */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
